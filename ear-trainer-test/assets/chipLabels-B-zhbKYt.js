@@ -1,1 +1,0 @@
-import{mi as e}from"./icons-DwC9KU6p.js";function t(t){return e({en:t,pl:{easy:`łatwy`,medium:`średni`,hard:`trudny`}[t]})}function n(){return e({en:`Random`,pl:`Losowa`})}export{n,t};
