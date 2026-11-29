@@ -1,0 +1,1 @@
+var e=[`listen-clips`,`real-music`,`moment`];function t(e){return e.startsWith(`listen.`)}function n(t){return e.includes(t)}function r(e,t){if(e.startsWith(`lesson:`)){let r=t(e.slice(7));return r!==void 0&&n(r)}return e.startsWith(`game:`)?n(e.slice(5).split(`:`)[0]):!1}export{r as n,t as r,n as t};

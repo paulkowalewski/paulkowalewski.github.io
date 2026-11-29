@@ -1,0 +1,1 @@
+function e(e,t=1){return Math.max(170,Math.min(430*t,70+e*26))}export{e as t};

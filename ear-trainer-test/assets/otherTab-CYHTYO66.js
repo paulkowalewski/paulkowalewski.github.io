@@ -1,0 +1,1 @@
+function e(e,t){typeof window<`u`&&window.addEventListener(`storage`,n=>{n.key===e&&n.newValue!==null&&t()})}export{e as t};

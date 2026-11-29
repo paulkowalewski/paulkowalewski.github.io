@@ -1,0 +1,1 @@
+import{kr as e,sa as t,yi as n}from"./icons-DwC9KU6p.js";var r=t();function i({name:t}){let{noteNaming:i}=n();return(0,r.jsx)(r.Fragment,{children:e(t,i)})}export{i as t};
