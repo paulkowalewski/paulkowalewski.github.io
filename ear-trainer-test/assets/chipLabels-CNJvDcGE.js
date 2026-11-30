@@ -1,0 +1,1 @@
+import{vi as e}from"./ui-Ds7wS9vX.js";function t(t){return e({en:t,pl:{easy:`łatwy`,medium:`średni`,hard:`trudny`}[t]})}function n(){return e({en:`Random`,pl:`Losowa`})}export{n,t};

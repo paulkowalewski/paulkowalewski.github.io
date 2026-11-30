@@ -1,1 +1,0 @@
-import{Ci as e,Nr as t,da as n}from"./ui-QtOKjTL3.js";var r=n();function i({name:n}){let{noteNaming:i}=e();return(0,r.jsx)(r.Fragment,{children:t(n,i)})}export{i as t};
