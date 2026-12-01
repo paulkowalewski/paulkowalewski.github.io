@@ -1,1 +1,0 @@
-import{t as e}from"./path-C2lwh0ss.js";var t={1:1,2:1,3:4,4:6,5:7,6:8,7:9};function n(t){let n=t.game.placement?.from??0;return n>0?e[Math.min(n,e.length-1)]?.stage??1:1}function r(e,r){return Math.min(r,t[n(e)])}export{r as t};

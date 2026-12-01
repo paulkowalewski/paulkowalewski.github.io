@@ -1,1 +1,0 @@
-import{a as e,f as t}from"./refs-DGWjVfwd.js";function n(t){return{task:e(t,`task`,[`identify`,`tap`])??`identify`}}function r(t){return{task:e(t,`task`,[`match`,`interval`,`degree`,`check`])??`match`,guide:e(t,`guide`,[`on`,`off`])!==`off`}}function i(e){return t(`rhythm`,e)}function a(e,n){return n&&e!==`check`?null:t(`sing`,e)}export{r as i,n,a as r,i as t};
