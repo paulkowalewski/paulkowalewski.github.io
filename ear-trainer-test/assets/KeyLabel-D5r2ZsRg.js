@@ -1,1 +1,0 @@
-import{Ei as e,Nr as t,ma as n}from"./ui-m_1TgdNm.js";var r=n();function i({name:n}){let{noteNaming:i}=e();return(0,r.jsx)(r.Fragment,{children:t(n,i)})}export{i as t};
