@@ -26,6 +26,10 @@ class BastardPianoProcessor extends AudioWorkletProcessor {
             // not a hard cut (a click): what is already queued fades out over FADE frames from the playhead
             const from = currentFrame
             const cut = from + FADE
+            // 5 Dec: chunks that start after the fade would only play silence; they stayed queued, and since the loop in
+            // process() stops at the first chunk still ahead, the next note (queued behind them) was skipped until they
+            // expired: up to the whole lookahead (0.07-0.5 s) of silence, then the note cut in mid-sound
+            this.queue = this.queue.filter((q) => q.start < cut)
             for (const q of this.queue) {
               if (q.cut === undefined || q.cut > cut) {
                 q.cut = cut
@@ -57,7 +61,7 @@ class BastardPianoProcessor extends AudioWorkletProcessor {
     while (q.length && q[0].start + q[0].n <= frame) q.shift()
     for (let i = 0; i < q.length; i++) {
       const c = q[i]
-      if (c.start >= frame + n) break
+      if (c.start >= frame + n) continue // not break: the queue is not always in order (a few chunks, cheap)
       const from = Math.max(frame, c.start)
       const to = Math.min(frame + n, c.start + c.n)
       for (let f = from; f < to; f++) {

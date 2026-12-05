@@ -1,1 +1,0 @@
-import{Ci as e,da as t,jr as n}from"./ui-CUOCs-od.js";var r=t();function i({name:t}){let{noteNaming:i}=e();return(0,r.jsx)(r.Fragment,{children:n(t,i)})}export{i as t};
