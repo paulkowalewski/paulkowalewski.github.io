@@ -1,1 +1,0 @@
-import{a as e,f as t}from"./refs-Dc_PxCbP.js";function n(t){return{task:e(t,`task`,[`match`,`interval`,`degree`,`check`])??`match`,guide:e(t,`guide`,[`on`,`off`])!==`off`}}function r(e){return t(`rhythm`,e)}function i(e,n){return n&&e!==`check`?null:t(`sing`,e)}export{i as n,n as r,r as t};

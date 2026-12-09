@@ -1,1 +1,0 @@
-import{Or as e,bi as t,ca as n}from"./ui-CxhfZJBi.js";var r=n();function i({name:n}){let{noteNaming:i}=t();return(0,r.jsx)(r.Fragment,{children:e(n,i)})}export{i as t};

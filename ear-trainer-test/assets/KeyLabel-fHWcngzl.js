@@ -1,0 +1,1 @@
+import{Jo as e,ga as t,oo as n}from"./refs-CqoJzrik.js";var r=e();function i({name:e}){let{noteNaming:i}=n();return(0,r.jsx)(r.Fragment,{children:t(e,i)})}export{i as t};
